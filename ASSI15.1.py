@@ -1,0 +1,15 @@
+# write a lambda function using map() which accepts list of numbers and return list of square of each number
+
+Square = lambda No: (No * No)
+
+def main():
+    Data = [1, 2, 3, 4, 5]
+
+    print("Input data:", Data)
+
+    MData = list(map(Square, Data))
+
+    print("Data after square:", MData)
+
+if __name__ == "__main__":
+    main()
